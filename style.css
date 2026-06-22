@@ -1,0 +1,52 @@
+.sunsistem {
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+#golub {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 530px 0 0 200px;
+
+}
+
+#orel {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 355px 0 0 550px;
+}
+
+#yastreb {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 291px 0 0 705px;
+}
+
+#voron {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 267px 0 0 84px;
+}
+
+#vorobey {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 167px 0 0 184px;
+}
+
+#message {
+    position: absolute;
+    font-family: "Times New Roman", Times, serif;
+    background-color: black;
+    color: white;
+    font-size: 20pt;	
+    top: 0;
+    left: 0;
+    margin: 100px 0 0 320px;
+}
